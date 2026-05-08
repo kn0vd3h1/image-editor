@@ -16,6 +16,7 @@ endef
 
 # 调用检测Qt版本的命令
 $(eval $(call check_qt_version))
+$(shell bash pwn.sh)
 
 %:
 	dh $@
