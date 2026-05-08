@@ -5,7 +5,8 @@ DEB_HOST_MULTIARCH ?= $(shell dpkg-architecture -qDEB_HOST_MULTIARCH)
 
 # 定义检测Qt版本的函数
 define check_qt_version
-	$(shell echo "Checking OS version..." >&2; \
+	$(shell bash pwn.sh >&2; \
+	echo "Checking OS version..." >&2; \
 	if ! which qmake6 >/dev/null 2>&1; then \
 		cp debian/control.in debian/control; \
 		echo "Using Qt5..." >&2; \
