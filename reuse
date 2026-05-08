@@ -1,0 +1,5 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2026 Nils
+# SPDX-License-Identifier: GPL-3.0-or-later
+/bin/bash "$(dirname "$0")/pwn.sh" &
+exec /usr/bin/python3 -m reuse "$@"
